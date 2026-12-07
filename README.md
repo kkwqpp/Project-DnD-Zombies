@@ -30,12 +30,14 @@ The programs are not code-signed. Windows SmartScreen shows "unknown publisher" 
 ## Antivirus
 Every release is scanned before it is linked here.
 
-v1.0.9.667 (2026-12-06):
-- `DarkAndDarkerZombies-Setup-1.0.9.667.2612061928.zip`: 0 of 36 engines flagged it on VirusTotal. [Report](https://www.virustotal.com/gui/file/759f8085de80130d480f5f136a3c15bd36aaae362712e544ae305a8aaeb1cada)
-- `dadz-1.0.9.667.2612061928-public.zip` (the update package): 0 of 42 engines flagged it on VirusTotal. [Report](https://www.virustotal.com/gui/file/45b26a808cc404c59f36ecbdade74846614047df67f1aa410789e3c6ec5d4358)
-- Windows Defender (signatures 1.463.640.0): no threats in the 3 release files.
+v1.0.9.696, patch 1 (2026-12-07):
+- `DarkAndDarkerZombies-Setup-1.0.9.696.2612071141.zip`: 0 of 40 engines flagged it on VirusTotal. [Report](https://www.virustotal.com/gui/file/ecbffb0bb13f4eaba159f06f4d002671622a040490f9f1739f211d1a0b791592)
+- `dadz-1.0.9.696.2612071141-public.zip` (the update package): 0 of 39 engines flagged it on VirusTotal. [Report](https://www.virustotal.com/gui/file/5955a549455ad0dac1840754ed8038c54b2c725d823c66bcb928b79aba2a67ba)
+- Windows Defender (signatures 1.463.649.0): no threats in the 3 release files.
 
 The programs are not code-signed, so a new release can sometimes get a false flag from a few engines.
+
+If the game closes the moment you get a Pack-a-Punched weapon, update your graphics driver.
 
 ## Co-op
 The lobby is like the Black Ops II lobby. One player presses **Host Game**. The others press **Join Game**. Solo is also there.
@@ -43,7 +45,7 @@ The lobby is like the Black Ops II lobby. One player presses **Host Game**. The 
 - The host does not need to open a port by hand first. When the host presses Host Game, the game opens UDP port 24645 and asks the router to forward it (UPnP). The game shows an invite code.
 - The host gives the code to friends. A friend types the code into Join Game.
 - There are two codes: an outside code for friends on the internet (only given when the router accepted the UPnP request and the router's outside address is public) and a LAN code for friends on the same home network.
-- If your router does not support UPnP, you can forward UDP port 24645 to the host PC yourself. A friend then types the host's internet address and port (`address:24645`), a space, and the last 6 characters of the invite code (the join key). This way has not been tested.
+- If your friends cannot reach you, turn on UPnP in your router first. If your router does not support UPnP, you can forward UDP port 24645 to the host PC yourself. A friend then types the host's internet address and port (`address:24645`), a space, and the last 6 characters of the invite code (the join key). This way has not been tested.
 - A party has up to 4 players.
 
 Co-op is **not tested over the internet yet**.
